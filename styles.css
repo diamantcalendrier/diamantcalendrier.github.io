@@ -286,12 +286,7 @@ a { color: inherit; }
   gap: clamp(3px, 1vw, 14px);
   width: min(100%, 900px);
   margin: clamp(28px, 5vw, 46px) auto 0;
-  padding: clamp(3px, 1.2vw, 14px);
-  border: 1px solid rgba(212,175,55,.4); border-radius: 22px;
-  background:
-    radial-gradient(500px 320px at 12% 10%, rgba(212,175,55,.14), transparent 65%),
-    linear-gradient(155deg, rgba(74,10,27,.92), rgba(28,3,10,.95));
-  box-shadow: var(--shadow), 0 0 34px rgba(212,175,55,.1);
+  padding: 0;
 }
 .diamant-section__photo {
   margin: 0; padding: 0; min-width: 0; min-height: 0;
