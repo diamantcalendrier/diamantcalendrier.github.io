@@ -1,7 +1,7 @@
 # DIAMANT · Calendrier de l'Avent 2026
 
 Site statique hébergé sur GitHub Pages :
-https://diamantcalendrier.github.io/diamant-calendrier/
+https://diamantcalendrier.github.io/
 
 ## Fonctionnement
 
