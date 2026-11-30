@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a0510">
+  <meta name="description" content="Le calendrier de l'Avent de Diamant — 24 surprises, chaque jour à minuit, édition Noël 2026.">
+
+  <!-- Aperçu du lien (Discord, Snapchat, WhatsApp, réseaux sociaux) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DIAMANT · Calendrier de l'Avent">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://diamantcalendrier.github.io/diamant-calendrier/">
+  <meta property="og:title" content="DIAMANT · Calendrier de l'Avent — Édition Noël 2026">
+  <meta property="og:description" content="24 surprises, chaque jour à minuit. Un calendrier de l'Avent tout en magie.">
+  <meta property="og:image" content="https://diamantcalendrier.github.io/diamant-calendrier/assets/diamant.png">
+  <meta property="og:image:secure_url" content="https://diamantcalendrier.github.io/diamant-calendrier/assets/diamant.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="863">
+  <meta property="og:image:height" content="1374">
+  <meta property="og:image:alt" content="Diamant — calendrier de l'Avent Noël 2026">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DIAMANT · Calendrier de l'Avent — Édition Noël 2026">
+  <meta name="twitter:description" content="24 surprises, chaque jour à minuit. Un calendrier de l'Avent tout en magie.">
+  <meta name="twitter:image" content="https://diamantcalendrier.github.io/diamant-calendrier/assets/diamant.png">
+  <meta name="twitter:image:alt" content="Diamant — calendrier de l'Avent Noël 2026">
+
+  <title>DIAMANT · Calendrier de l'Avent — Édition Noël 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow ambient__glow--one"></div>
+    <div class="ambient__glow ambient__glow--two"></div>
+    <div class="stars" id="stars"></div>
+    <div class="snow" id="snow"></div>
+  </div>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="topbar__logo" href="#haut">DIAMANT</a>
+      <nav class="topbar__nav" aria-label="Navigation principale">
+        <a href="#haut">Accueil</a>
+        <a href="#calendrier">Mon Calendrier</a>
+        <a href="#surprise">Ta Surprise</a>
+      </nav>
+      <button class="preview-toggle" id="previewToggle" type="button" aria-pressed="false" aria-haspopup="dialog" aria-controls="previewModal">
+        <span aria-hidden="true">✧</span> Accès privé
+      </button>
+    </header>
+
+    <main class="stage" id="haut">
+      <figure class="hero-photo">
+        <img src="assets/ruby.png" alt="Diamant — photographie originale de Noël">
+        <figcaption>DIAMANT · NOËL 2026</figcaption>
+      </figure>
+
+      <div class="stage__center">
+        <section class="hero">
+          <p class="hero__eyebrow">DIAMANT · ÉDITION DE NOËL · DÉCEMBRE 2026</p>
+          <h1>La magie de Noël<br><span>commence ici...</span></h1>
+          <p class="hero__subtitle">24 jours, 24 surprises, et un peu de magie chaque jour. ♡</p>
+          <a class="cta" href="#calendrier">DÉCOUVRIR MON CALENDRIER ↓</a>
+        </section>
+
+        <section class="progress-panel" aria-label="Progression du calendrier">
+          <div class="progress-panel__row">
+            <div class="progress-panel__left">
+              <p class="progress-panel__count" id="progressLabel" aria-live="polite">0 / 24 surprises découvertes</p>
+              <div class="progress-track" role="progressbar" aria-label="Surprises découvertes" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="progressTrack">
+                <div class="progress-track__fill" id="progressFill"></div>
+              </div>
+            </div>
+            <div class="countdown">
+              <span class="countdown__label">⏱ Prochain déblocage dans :</span>
+              <span class="countdown__timer" id="nextLabel">--h --min --s</span>
+            </div>
+          </div>
+          <p class="today-badge" id="todayBadge">OUVERTURE LE 1ER DÉCEMBRE À MINUIT</p>
+          <p class="mode-notice" id="modeNotice" hidden>Mode aperçu : validation serveur indisponible, l’heure de référence peut être approximative.</p>
+        </section>
+
+        <section class="calendar" id="calendrier" aria-labelledby="calendarTitle">
+          <div class="calendar__heading">
+            <h2 id="calendarTitle">Mon Calendrier</h2>
+            <p>Une case par jour, à minuit, jusqu’au 24 décembre.</p>
+          </div>
+          <div class="calendar-grid" id="calendarGrid"></div>
+        </section>
+      </div>
+    </main>
+
+    <section class="diamant-section" id="surprise" aria-label="Diamant">
+      <figure class="diamant-section__photo">
+        <img src="assets/diamant.png" alt="Diamant — édition Noël 2026">
+      </figure>
+      <div class="diamant-section__list">
+        <div class="feature"><span aria-hidden="true">🎁</span><p>24 surprises à découvrir</p></div>
+        <div class="feature"><span aria-hidden="true">✨</span><p>Une dose de magie chaque jour</p></div>
+        <div class="feature"><span aria-hidden="true">♡</span><p>Fait avec amour par Diamant ♡</p></div>
+        <div class="feature"><span aria-hidden="true">🌟</span><p>Toutes les cases seront ouvertes avant Noël ! ✨</p></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>DIAMANT · ÉDITION DE NOËL · DÉCEMBRE 2026</p>
+      <p class="site-footer__small">24 jours · 24 surprises · un peu de magie</p>
+    </footer>
+  </div>
+
+  <div class="preview-modal" id="previewModal" hidden>
+    <div class="preview-modal__backdrop" id="previewBackdrop"></div>
+    <div class="preview-modal__card" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+      <button class="preview-modal__close" id="previewClose" type="button" aria-label="Fermer">×</button>
+      <p class="modal__eyebrow">ACCÈS PRIVÉ</p>
+      <h2 id="previewTitle">Voir toutes les cases</h2>
+      <p class="preview-modal__intro">Entre ton code secret pour afficher les 24 surprises sur cet appareil uniquement.</p>
+      <form id="previewForm" autocomplete="off">
+        <input id="previewCode" type="password" aria-label="Code privé" autocomplete="off" placeholder="Ton code privé" required>
+        <button type="submit">Déverrouiller l’aperçu</button>
+      </form>
+      <p class="preview-modal__error" id="previewError" hidden>Code incorrect.</p>
+      <button class="preview-modal__logout" id="previewLogout" type="button" hidden>Retirer l’accès privé</button>
+    </div>
+  </div>
+
+  <div class="modal" id="surpriseModal" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__card modal__card--default" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" type="button" aria-label="Fermer la surprise">×</button>
+      <div class="modal__particles" id="modalParticles" aria-hidden="true"></div>
+      <p class="modal__eyebrow">JOUR <span id="modalDay">01</span> · DIAMANT</p>
+      <div class="modal__emoji" id="modalEmoji" aria-hidden="true">🎁</div>
+      <h2 class="modal__title" id="modalTitle">Ta surprise</h2>
+      <p class="modal__message" id="modalMessage"></p>
+      <div class="modal__gift">
+        <span>TON CADEAU DU JOUR</span>
+        <strong id="modalGift"></strong>
+      </div>
+      <p class="modal__detail" id="modalDetail"></p>
+      <div class="modal__media" id="modalMedia"></div>
+      <p class="modal__final" id="modalFinal" hidden></p>
+      <p class="modal__signature">DIAMANT · NOËL 2026 ❤️</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="gifts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
