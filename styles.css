@@ -294,17 +294,14 @@ a { color: inherit; }
   box-shadow: var(--shadow), 0 0 34px rgba(212,175,55,.1);
 }
 .diamant-section__photo {
-  margin: 0; padding: clamp(3px, .8vw, 6px); min-width: 0; min-height: 0;
+  margin: 0; padding: 0; min-width: 0; min-height: 0;
   aspect-ratio: 1 / 1;
-  border: 1px solid rgba(212,175,55,.5); border-radius: 16px;
-  background: linear-gradient(160deg, rgba(212,175,55,.16), rgba(42,5,16,.9));
   overflow: hidden;
 }
 .diamant-section__photo img {
+  display: block;
   width: 100%; height: 100%;
   object-fit: cover; object-position: center 38%;
-  border-radius: 11px;
-  background: radial-gradient(circle at 50% 25%, #3b0715, #160207 75%);
 }
 .diamant-section__list {
   display: grid;
