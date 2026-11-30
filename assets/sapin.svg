@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sapin de Noël">
+  <rect width="64" height="64" rx="14" fill="#2a0510"/>
+  <path d="M32 5 36.5 16 27.5 16Z" fill="#f7d774"/>
+  <path d="M32 12 45 33H19Z" fill="#0f6b3a"/>
+  <path d="M32 23 49.5 46H14.5Z" fill="#0b5930"/>
+  <rect x="29" y="46" width="6" height="10" rx="2" fill="#7a3b1d"/>
+  <circle cx="26" cy="30" r="2.6" fill="#d92b3f"/>
+  <circle cx="38" cy="31" r="2.6" fill="#f7d774"/>
+  <circle cx="21" cy="42" r="2.8" fill="#f7d774"/>
+  <circle cx="32" cy="40" r="2.8" fill="#d92b3f"/>
+  <circle cx="43" cy="42" r="2.8" fill="#d92b3f"/>
+</svg>
