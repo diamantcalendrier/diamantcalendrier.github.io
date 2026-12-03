@@ -118,14 +118,28 @@
     return { serverNow: nowMs, availableDay: available, openings: openings };
   }
 
+  function countAvailable(openings, nowMs) {
+    var count = 0;
+    openings.forEach(function (time) { if (time <= nowMs) count += 1; });
+    return count;
+  }
+
   async function fetchState() {
     try {
       var response = await fetch('state.json', { cache: 'no-store' });
       if (response.ok) {
         var data = await response.json();
-        if (data && Array.isArray(data.openings) && data.openings.length === DAYS && Number.isFinite(data.serverNow)) {
-          data.verified = true;
-          return data;
+        if (data && Array.isArray(data.openings) && data.openings.length === DAYS) {
+          /* state.json peut être en retard si GitHub Actions tarde à tourner.
+             L'en-tête Date de la réponse donne l'heure serveur réelle. */
+          var headerNow = Date.parse(response.headers.get('date') || '');
+          var trustedNow = Number.isFinite(headerNow) ? headerNow : Number(data.serverNow);
+          if (Number.isFinite(trustedNow)) {
+            data.serverNow = trustedNow;
+            data.availableDay = countAvailable(data.openings, trustedNow);
+            data.verified = true;
+            return data;
+          }
         }
       }
     } catch (_) { /* état généré indisponible */ }
