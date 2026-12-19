@@ -1,10 +1,10 @@
 {
   "verified": true,
-  "serverNow": 1797719515197,
+  "serverNow": 1797722585584,
   "timezone": "Europe/Paris",
   "calendarYear": 2026,
   "totalDays": 24,
-  "availableDay": 19,
+  "availableDay": 20,
   "openings": [
     1796079600000,
     1796166000000,
@@ -31,15 +31,15 @@
     1797980400000,
     1798066800000
   ],
-  "nextOpeningAt": 1797721200000,
+  "nextOpeningAt": 1797807600000,
   "calendarStart": 1796079600000,
   "calendarEnd": 1798153200000,
   "parisNow": {
     "year": 2026,
     "month": 12,
-    "day": 19,
-    "hour": 23,
-    "minute": 31,
-    "second": 55
+    "day": 20,
+    "hour": 0,
+    "minute": 23,
+    "second": 5
   }
 }
