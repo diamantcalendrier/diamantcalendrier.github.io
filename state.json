@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "serverNow": 1798193718448,
+  "serverNow": 1798197060495,
   "timezone": "Europe/Paris",
   "calendarYear": 2026,
   "totalDays": 24,
@@ -38,8 +38,8 @@
     "year": 2026,
     "month": 12,
     "day": 25,
-    "hour": 11,
-    "minute": 15,
-    "second": 18
+    "hour": 12,
+    "minute": 11,
+    "second": 0
   }
 }
